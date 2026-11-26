@@ -5,9 +5,13 @@ body { touch-action: none; overscroll-behavior: none; -webkit-user-select: none;
 h1 { display: none; }
 canvas {
   display: block;
-  width: 100vw;
-  height: 100vh;
-  height: 100dvh;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: min(100vw, 133.333dvh);
+  height: min(100dvh, 75vw);
+  aspect-ratio: 4 / 3;
   background: #2E4053;
   touch-action: none;
   -webkit-tap-highlight-color: transparent;
